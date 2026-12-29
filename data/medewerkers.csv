@@ -1,0 +1,13 @@
+MedewerkerID,Afdeling,Functie,Rol,InDienstDatum,UitDienstDatum,Status
+M001,Operations,Operationeel medewerker,Operationeel medewerker,2024-01-15,,Actief
+M002,Operations,Operationeel medewerker,Operationeel medewerker,2024-03-01,,Actief
+M003,Operations,Warehouse supervisor,Warehouse supervisor,2023-06-12,,Actief
+M004,Finance,Finance medewerker,Finance medewerker,2022-09-01,,Actief
+M005,Finance,Finance medewerker,Finance medewerker,2024-02-19,,Actief
+M006,Finance,Finance manager,Finance medewerker,2021-11-08,,Actief
+M007,IT,Support engineer,IT-support,2023-04-17,,Actief
+M008,IT,Support engineer,IT-support,2024-05-06,,Actief
+M009,Operations,Tijdelijke uitzendkracht,Externe uitzendkracht,2025-11-03,2027-03-31,Actief
+M010,HR,HR-medewerker,HR-medewerker,2022-02-14,,Actief
+M011,Operations,Operationeel medewerker,Operationeel medewerker,2025-08-25,,Actief
+M012,Finance,Finance medewerker,Finance medewerker,2025-10-01,,Actief

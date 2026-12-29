@@ -1,0 +1,7 @@
+Applicatie,Eigenaar,Criticiteit,Doelgroep,Opmerking
+Microsoft 365,IT,Hoog,"Alle rollen; uitzendkrachten beperkt","E-mail, Teams en documenten"
+CargoWise,Operations,Hoog,"Operationeel, supervisors, IT-support (alleen lezen), uitzendkrachten",Logistieke operatie
+WMS,Operations,Hoog,"Operationeel, supervisors, IT-support (alleen lezen), uitzendkrachten",Magazijnbeheer
+Webex,IT,Midden,"Alle rollen behalve uitzendkrachten",Vergaderen en bellen
+Finance ERP,Finance,Hoog,"Finance medewerkers",Boekhouding en rapportage
+HR-systeem,HR,Hoog,"HR-medewerkers","Personeelsdossiers; bevat persoonsgegevens"

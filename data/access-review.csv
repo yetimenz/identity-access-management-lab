@@ -1,0 +1,14 @@
+MedewerkerID,Rol,Applicatie,ToegangNodig,Toegangsniveau,Reden,Reviewer,Beslissing,EindDatumToegang,Reviewdatum
+M001,Operationeel medewerker,CargoWise,Ja,Volledig,Uitvoert zendingen,Operations Manager,Behouden,,2026-12-15
+M002,Operationeel medewerker,WMS,Ja,Volledig,Magazijnwerk,Operations Manager,Behouden,,2026-12-15
+M003,Warehouse supervisor,CargoWise,Ja,Volledig,Supervisie,Operations Manager,Behouden,,2026-12-15
+M004,Finance medewerker,Finance ERP,Ja,Volledig,Boekhouding,Finance Lead,Behouden,,2026-12-15
+M005,Finance medewerker,Finance ERP,Ja,Volledig,Boekhouding,Finance Lead,Behouden,,2026-12-15
+M006,Finance medewerker,Finance ERP,Ja,Volledig,Managementrapportage,Finance Lead,Behouden,,2026-12-15
+M007,IT-support,CargoWise,Ja,Alleen lezen,Diagnose van incidenten,IT Manager,Behouden,,2026-12-15
+M008,IT-support,Finance ERP,Nee,Geen,Geen supporttaak: least privilege,IT Manager,Verwijderen,,2026-12-15
+M009,Externe uitzendkracht,WMS,Ja,Volledig,Tijdelijk magazijnwerk,Operations Manager,Behouden tot einddatum,2027-03-31,2026-12-15
+M010,HR-medewerker,HR-systeem,Ja,Volledig,Personeelsbeheer,HR Manager,Behouden,,2026-12-15
+M011,Operationeel medewerker,CargoWise,Ja,Volledig,Uitvoert zendingen,Operations Manager,Behouden,,2026-12-15
+M012,Finance medewerker,Finance ERP,Ja,Volledig,Boekhouding,Finance Lead,Behouden,,2026-12-15
+
